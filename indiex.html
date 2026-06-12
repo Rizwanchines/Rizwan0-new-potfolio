@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizwan Portfolio</title>
+
+    <!-- Tailwind CSS CDN - No Bootstrap -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Navbar -->
+    <header class="flex justify-between items-center px-8 py-4 shadow-md sticky top-0 bg-white z-50">
+        <h1 class="text-2xl font-bold text-orange-500">Riz<span style="color: black;">wan</span></h1>
+        <nav class="space-x-6 hidden md:flex">
+            <a href="#services" class="hover:text-orange-500">Services</a>
+            <a href="#work" class="hover:text-orange-500">Work</a>
+            <a href="#about" class="hover:text-orange-500">About</a>
+            <a href="#reviews" class="hover:text-orange-500">Reviews</a>
+            <a href="#blog" class="hover:text-orange-500">Blog</a>
+            <a href="#contact" class="hover:text-orange-500">Contact</a>
+        </nav>
+
+        <div class="nav-opt">
+
+            <i class="fa-regular fa-moon"></i>
+            <a href="">Hire me <i class="fa-solid fa-arrow-right"></i></a>
+
+        </div>
+        <!-- <div class="nav">
+                <button id="btn2">change mode</button>
+              
+
+            </div> -->
+    </header>
+
+    <!-- Hero Section -->
+    <section class="flex flex-col md:flex-row items-center justify-between px-8 py-16" data-aos="fade-up">
+        <div class="md:w-1/2 space-y-6">
+            <p class="text-orange-500 font-semibold">AVAILABLE FOR WORK</p>
+            <h2 class="text-4xl font-bold">Hi, I’m Rizwan</h2>
+            <p class="text-lg text-gray-600">Freelance UI/UX Designer & Frontend Developer. I design and build digital
+                products that people love to use — fast, clean, and accessible.</p>
+            <div class="space-x-4">
+                <a href="#work" class="view-my">View my
+                    work <i class="fa-solid fa-angle-down"></i></a>
+                <a href="#contact"
+                    class="border border-orange-500 text-orange-500 px-4 py-2 rounded-md hover:bg-orange-100">Get in
+                    touch</a>
+            </div>
+            <div class="flex space-x-8 pt-6">
+                <div>
+                    <p class="text-2xl font-bold">34+</p>
+                    <p class="text-gray-500">Projects done</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-bold">21+</p>
+                    <p class="text-gray-500">Happy clients</p>
+                </div>
+                <div>
+                    <p class="text-2xl font-bold">5y</p>
+                    <p class="text-gray-500">Experience</p>
+                </div>
+            </div> 
+        </div>
+        <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center heroimg">
+            <img src="hdeg.jpeg" alt="Rizwan portrait" class="rounded-lg shadow-lg" />
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="px-8 py-16" data-aos="fade-up">
+        <div class="text-center mb-12" data-aos="flip-left">
+            <p class="text-orange-500 font-semibold">WHAT I DO</p>
+            <h2 class="text-4xl font-bold">Services</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-6 border rounded-lg shadow hover:shadow-lg transition card">
+                <div class="w-12 h-12 flex items-center justify-center bg-orange-50 rounded-xl mb-6">
+                    <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2h-2">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">UI/UX Design</h3>
+                <p class="text-gray-600">From wireframes to polished Figma prototypes. Intuitive interfaces that convert
+                    visitors into users.</p>
+            </div>
+            <div class="p-6 border rounded-lg shadow hover:shadow-lg transition card">
+                <div class="w-12 h-12 flex items-center justify-center bg-orange-50 rounded-xl mb-6">
+                    <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Frontend Dev</h3>
+                <p class="text-gray-600">Production-grade code with Tailwind CSS. Pixel-perfect, responsive,
+                    SEO-friendly and blazing fast.</p>
+            </div>
+            <div class="p-6 border rounded-lg shadow hover:shadow-lg transition card">
+                <div class="w-12 h-12 flex items-center justify-center bg-orange-50 rounded-xl mb-6">
+                    <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Landing Pages</h3>
+                <p class="text-gray-600">High-converting pages for SaaS and personal brands. Designed to drive action
+                    from first scroll.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="px-8 py-16" data-aos="fade-up">
+        <h2 class="text-3xl font-bold mb-12" data-aos="fade-right">Selected work</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6 flex-col card">
+                <img src="imges/1.jpg" alt="Novu SaaS Dashboard" class="rounded-md mb-4">
+                <h3 class="text-xl font-semibold mb-2">Novu — SaaS Dashboard</h3>
+                <p class="text-sm text-gray-500 mb-2">SaaS • Figma • Tailwind</p>
+                <p class="text-gray-600 flex-grow">Dashboard UI for SaaS product.</p>
+                <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">View case study →</a>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6 flex-col card">
+                <img src="imges/2.jpg" alt="Finlo Fintech App" class="rounded-md mb-4">
+                <h3 class="text-xl font-semibold mb-2">Finlo — Fintech App</h3>
+                <p class="text-sm text-gray-500 mb-2">Fintech • Landing page</p>
+                <p class="text-gray-600 flex-grow">Marketing site for personal finance app.</p>
+                <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">View case study →</a>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition p-6 flex-col card">
+                <img src="imges/3.jpg" alt="Orea Creative Agency" class="rounded-md mb-4">
+                <h3 class="text-xl font-semibold mb-2">Orea — Creative Agency</h3>
+                <p class="text-sm text-gray-500 mb-2">Agency • Animation</p>
+                <p class="text-gray-600 flex-grow">Bold editorial site with scroll animations.</p>
+                <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">View case study →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="px-8 py-16 md:flex md:items-center md:gap-12" data-aos="fade-up">
+        <div class="md:w-1/3 mb-8 md:mb-0">
+            <img src="hdeg.jpeg" alt="Rizwan portrait" class="rounded-lg shadow-lg w-full">
+        </div>
+        <div class="md:w-2/3 space-y-6">
+            <p class="text-orange-500 font-semibold">ABOUT ME</p>
+            <h2 class="text-3xl font-bold">A bit about who I am</h2>
+            <p class="text-gray-600">I’m Rizwan, a freelance designer and frontend developer based in Paris with 5 years
+                of experience shipping digital products.</p>
+            <p class="text-gray-600">I believe great interfaces are invisible. When I’m not coding, you’ll find me
+                hiking or hunting for espresso.</p>
+            <div>
+                <h3 class="text-xl font-semibold mb-4">Stack & Tools</h3>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-3 py-1 bg-gray-100 rounded-md">Tailwind CSS</span>
+                    <span class="px-3 py-1 bg-gray-100 rounded-md">Alpine.js</span>
+                    <span class="px-3 py-1 bg-gray-100 rounded-md">Figma</span>
+                    <span class="px-3 py-1 bg-gray-100 rounded-md">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="px-8 py-16" data-aos="fade-up">
+        <p class="text-orange-500 font-semibold" data-aos="fade-right">SOCIAL PROOF</p>
+        <h2 class="text-3xl font-bold mb-12" data-aos="fade-right">What clients say</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-50 rounded-lg shadow p-6 flex-col hover:shadow-lg transition">
+                <p class="text-yellow-500 text-lg mb-2">★★★</p>
+                <p class="text-gray-700 flex-grow">“Rizwan delivered our redesign in record time. Conversion rate jumped
+                    28%.”</p>
+                <div class="mt-4">
+                    <p class="font-semibold">Sarah Müller</p>
+                    <p class="text-sm text-gray-500">CPO, Novu</p>
+                </div>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow p-6 flex-col hover:shadow-lg transition">
+                <p class="text-yellow-500 text-lg mb-2">★★★</p>
+                <p class="text-gray-700 flex-grow">“He moves fast and the result always exceeds what we imagined.”</p>
+                <div class="mt-4">
+                    <p class="font-semibold">Thomas Renault</p>
+                    <p class="text-sm text-gray-500">Founder, Finlo</p>
+                </div>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow p-6 flex-col hover:shadow-lg transition">
+                <p class="text-yellow-500 text-lg mb-2">★★★</p>
+                <p class="text-gray-700 flex-grow">“Clean code, zero hand-holding needed. Polished site in 2 weeks.”</p>
+                <div class="mt-4">
+                    <p class="font-semibold">Camille Dufresne</p>
+                    <p class="text-sm text-gray-500">Creative Director, Orea</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="px-8 py-16" data-aos="fade-up">
+        <p class="text-orange-500 font-semibold" data-aos="fade-right">THOUGHTS</p>
+        <h2 class="text-3xl font-bold mb-12" data-aos="fade-right">From the blog</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition flex-col">
+                <img src="imges/4.jpg" alt="Tailwind Blog Post" class="rounded-t-lg">
+                <div class="p-6 flex-col flex-grow">
+                    <p class="text-sm text-gray-500 mb-2">Design • Mar 8, 2025</p>
+                    <h3 class="text-xl font-semibold mb-2">Why I ditched heavy CSS frameworks for Tailwind</h3>
+                    <p class="text-gray-600 flex-grow">After years of fighting specificity wars, here’s what convinced
+                        me.</p>
+                    <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">Read more →</a>
+                </div>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition flex-col">
+                <img src="imges/5.jpg" alt="Design System Blog Post" class="rounded-t-lg">
+                <div class="p-6 flex-col flex-grow">
+                    <p class="text-sm text-gray-500 mb-2">Dev • Feb 21, 2025</p>
+                    <h3 class="text-xl font-semibold mb-2">Building a design system from scratch in a weekend</h3>
+                    <p class="text-gray-600 flex-grow">Tokens, components, docs — my 48 hour process.</p>
+                    <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">Read more →</a>
+                </div>
+            </div>
+            <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg transition flex-col">
+                <img src="imges/6.jpg" alt="Freelancing Blog Post" class="rounded-t-lg">
+                <div class="p-6 flex-col flex-grow">
+                    <p class="text-sm text-gray-500 mb-2">Freelance • Jan 14, 2025</p>
+                    <h3 class="text-xl font-semibold mb-2">5 lessons from my first year of full-time freelancing</h3>
+                    <p class="text-gray-600 flex-grow">Contracts, pricing, scope creep — things nobody tells you.</p>
+                    <a href="#" class="mt-4 text-orange-500 font-medium hover:underline">Read more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="px-8 py-16 grid md:grid-cols-2 gap-12" data-aos="fade-up">
+        <div class="bg-gray-900 text-white rounded-lg p-10 flex-col justify-center">
+            <p class="text-orange-500 font-semibold">GET IN TOUCH</p>
+            <h2 class="text-3xl font-bold mt-2 mb-6">Let’s work together</h2>
+            <p class="text-gray-300 mb-6">I’m open to UI/UX and frontend missions. Landing page, full product redesign,
+                or just a second pair of eyes — let’s talk.</p>
+            <ul class="space-y-3">
+                <li><strong>Email:</strong> <a href="mailto:rrizochines7@gmail.com"
+                        class="text-orange-400 hover:underline">rrizochines7@gmail.com</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/Rizwan" target="_blank"
+                        class="text-orange-400 hover:underline">linkedin.com/in/Rizwan-dev</a></li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/Rizwan" target="_blank"
+                        class="text-orange-400 hover:underline">github.com/Rizwan-dev</a></li>
+            </ul>
+        </div>
+        <div class="bg-gray-50 rounded-lg shadow p-10">
+            <form id="contactForm" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Jane Smith" required
+                        class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-orange-500 focus:border-orange-500">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="jane@company.com" required
+                        class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-orange-500 focus:border-orange-500">
+                </div>
+                <div>
+                    <label for="subject" class="block text-sm font-medium text-gray-700">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project inquiry"
+                        class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-orange-500 focus:border-orange-500">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700">Message *</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required
+                        class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-orange-500 focus:border-orange-500"></textarea>
+                </div>
+                <button type="submit" class="bg-orange-500 text-white px-6 py-3 rounded-md hover:bg-orange-600">Send
+                    message →</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-center py-6 mt-12">
+        <p class="text-gray-600">&copy; 2026 Rizwan. All rights reserved.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
